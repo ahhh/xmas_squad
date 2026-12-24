@@ -1,0 +1,8 @@
+{
+  "name": "Ho Ho Hold the Line", "short_name": "Hold the Line", "start_url": "./", "scope": "./",
+  "display": "fullscreen", "orientation": "any", "background_color": "#17204f", "theme_color": "#17204f",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

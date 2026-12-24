@@ -1,0 +1,40 @@
+// Two-tone icons on a 48 grid. currentColor is the ink; --hi is the accent.
+const h = 'fill="var(--hi)"', f = 'fill="currentColor"', l = (w = 4) => `fill="none" stroke="currentColor" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"`, lh = (w = 4) => `fill="none" stroke="var(--hi)" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"`;
+const ICONS = {
+  cookie: `<circle cx="24" cy="24" r="17" ${h}/><circle cx="18" cy="19" r="3.2" ${f}/><circle cx="29" cy="17" r="2.6" ${f}/><circle cx="31" cy="28" r="3.2" ${f}/><circle cx="19" cy="31" r="2.8" ${f}/>`,
+  clock: `<circle cx="24" cy="25" r="16" ${h}/><circle cx="24" cy="25" r="16" ${l()}/><path d="M24 15v10l7 5" ${l()}/>`,
+  scroll: `<path d="M13 8h22v32H13z" ${h}/><path d="M13 8h22v32H13zM19 17h10M19 24h10M19 31h6" ${l(3.5)}/>`,
+  bow: `<path d="M24 22C16 8 5 12 7 20s10 7 17 2zM24 22C32 8 43 12 41 20s-10 7-17 2z" ${h}/><path d="M22 24 13 41M26 24l9 17" ${l(5)}/><circle cx="24" cy="22" r="5" ${f}/>`,
+  mitten: `<path d="M15 34V17a9 9 0 0 1 18 0v4c5-4 9 1 6 5l-6 8z" ${h}/><rect x="12" y="33" width="24" height="9" rx="4" ${f}/>`,
+  coal: `<path d="M8 32 14 18l12-6 12 8 3 14-12 7H15z" ${f}/><path d="m14 18 10 7 14-5M24 25l-3 15" ${lh(2.5)}/>`,
+  stocking: `<path d="M17 14h14v15l-3 8c-3 6-17 6-17 0 0-4 6-4 6-9z" ${h}/><rect x="14" y="7" width="20" height="9" rx="4" ${f}/>`,
+  jacket: `<path d="M16 9h16l9 8-4 8-4-2v18H15V23l-4 2-4-8z" ${h}/><path d="M24 10v31M15 24h18M15 32h18" ${l(3)}/>`,
+  flake: `<path d="M24 6v36M8.500 15l31 18M8.500 33l31-18" ${l(4)}/><path d="m19 9 5 5 5-5M19 39l5-5 5 5" ${lh(3)}/><circle cx="24" cy="24" r="4" ${h}/>`,
+  ribbon: `<path d="M6 34 18 14l10 20L40 12" ${l(5)}/><path d="M33 10h9v9" ${lh(5)}/>`,
+  tape: `<circle cx="21" cy="24" r="14" ${h}/><circle cx="21" cy="24" r="5" ${f}/><path d="M21 38h21v-6H32" ${l(4)}/>`,
+  crumbs: `<circle cx="24" cy="24" r="9" ${h}/><rect x="6" y="8" width="8" height="8" rx="2" ${f}/><rect x="34" y="7" width="7" height="7" rx="2" ${f}/><rect x="36" y="32" width="8" height="8" rx="2" ${f}/><rect x="8" y="33" width="7" height="7" rx="2" ${f}/>`,
+  bolt: `<path d="M28 4 10 27h11l-3 17 20-25H26z" ${h}/><path d="M28 4 10 27h11l-3 17 20-25H26z" ${l(3)}/>`,
+  mug: `<path d="M9 16h24v16a8 8 0 0 1-8 8h-8a8 8 0 0 1-8-8z" ${f}/><path d="M33 20h4a5 5 0 0 1 0 11h-4" ${l()}/><rect x="13" y="9" width="8" height="8" rx="2" ${h}/><rect x="22" y="11" width="8" height="8" rx="2" ${h}/>`,
+  candy: `<path d="M17 43V17a8 8 0 0 1 16 0v3" ${l(8)}/><path d="M17 36v-5M17 25v-4M22 10l4-1M33 15v2" ${lh(8)} style="stroke-linecap:butt"/>`,
+  bell: `<path d="M24 7c10 0 12 8 12 17l4 9H8l4-9c0-9 2-17 12-17z" ${h}/><circle cx="24" cy="38" r="5" ${f}/><path d="M9 33h30" ${l()}/>`,
+  shield: `<path d="M24 5 40 11v12c0 10-7 17-16 20C15 40 8 33 8 23V11z" ${h}/><path d="M24 5v38M8 23h32" ${l(4)}/>`,
+  soldier: `<rect x="15" y="5" width="18" height="14" rx="3" ${f}/><rect x="16" y="19" width="16" height="11" rx="2" ${h}/><path d="M12 43V34a4 4 0 0 1 4-4h16a4 4 0 0 1 4 4v9z" ${f}/><path d="M20 24h.1M28 24h.1" ${l(3.5)}/>`,
+  gear: `<path d="M24 5v38M5 24h38M10.500 10.500l27 27M37.500 10.500l-27 27" ${l(7)}/><circle cx="24" cy="24" r="12" ${f}/><circle cx="24" cy="24" r="6" ${h}/>`,
+  heart: `<path d="M24 41C4 28 6 10 16 10c5 0 8 5 8 5s3-5 8-5c10 0 12 18-8 31z" ${h}/><path d="M24 20v12M18 26h12" ${l(4)}/>`,
+  snowball: `<circle cx="28" cy="26" r="14" ${h}/><path d="M4 18h9M3 26h8M6 34h8" ${l(4)}/>`,
+  icicle: `<path d="M8 8h32l-5 14-3-6-6 26-6-22-4 10z" ${h}/><path d="M7 8h34" ${l(5)}/>`,
+  gift: `<rect x="8" y="19" width="32" height="22" rx="3" ${h}/><path d="M24 14v27M6 19h36" ${l(5)}/><path d="M24 17C18 5 9 9 14 15s10 2 10 2c6-12 15-8 10-2s-10 2-10 2z" ${l(3.5)}/>`,
+  cake: `<path d="M9 22h30v16a4 4 0 0 1-4 4H13a4 4 0 0 1-4-4z" ${f}/><path d="M8 23c0-12 32-12 32 0 0 5-5 5-6 1-1 5-6 5-7 0-1 5-6 5-7 0-1 5-12 5-12-1z" ${h}/><circle cx="24" cy="11" r="4" ${f}/>`,
+  hat: `<path d="M10 32C12 12 26 4 38 18c-6-3-9 2-5 14z" ${h}/><rect x="6" y="30" width="32" height="9" rx="4.500" ${f}/><circle cx="39" cy="20" r="5" ${f}/>`,
+  boots: `<path d="M14 7h13v20l12 5v8H14z" ${h}/><path d="M12 40h28M14 14h13" ${l(4.5)}/>`,
+  charm: `<path d="m24 6 5.500 12 13 1.500-9.600 8.800L35.500 41 24 34.600 12.500 41l2.600-12.700L5.500 19.500l13-1.500z" ${h}/><path d="m24 6 5.500 12 13 1.500-9.600 8.800L35.500 41 24 34.600 12.500 41l2.600-12.700L5.500 19.500l13-1.500z" ${l(3)}/>`,
+  cross: `<path d="M24 42V8M10 42V20M38 42V20" ${l(4.5)}/><path d="m17 14 7-8 7 8M5 25l5-6 5 6M33 25l5-6 5 6" ${lh(4)}/>`,
+  nose: `<path d="M24 24 4 12v24z" ${h} transform="rotate(90 24 24)"/><circle cx="24" cy="30" r="11" ${f}/><circle cx="20" cy="26" r="3" ${h}/>`,
+  dove: `<path d="M8 27c8 1 11-3 13-8 2-6 8-9 14-6l6 2-6 3c1 13-9 20-20 18l-7 5 3-8z" ${f}/><path d="M22 23C13 20 9 12 10 5c9 1 17 7 18 15z" ${h}/>`,
+  star: `<path d="m24 5 5.500 12.500L43 19l-10 9 2.800 13.500L24 34.500 12.200 41.500 15 28 5 19l13.500-1.500z" ${h}/><path d="M24 44V34M17 41l3-8M31 41l-3-8" ${l(4)}/>`,
+  lantern: `<path d="M14 18h20v20H14z" ${h}/><path d="M14 18h20v20H14zM11 40h26M12 18l12-9 12 9M24 9V4" ${l(4)}/><path d="M24 22c5 6 3 11 0 11s-5-5 0-11z" ${f}/>`,
+  pause: `<path d="M17 12v24M31 12v24" ${l(7)}/>`,
+};
+export const WEAPON_ICON = { snowball: 'snowball', presents: 'gift', candy: 'candy', fruitcake: 'cake', lights: 'bolt', cocoa: 'mug', nosebeam: 'nose', halo: 'lantern', topper: 'star' };
+export const SLOT_ICON = { hat: 'hat', mitts: 'mitten', boots: 'boots', charm: 'charm' };
+export const icon = (id) => `<svg viewBox="0 0 48 48" aria-hidden="true">${ICONS[id] || ICONS.gift}</svg>`;
